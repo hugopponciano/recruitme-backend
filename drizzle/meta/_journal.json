@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1764780361020,
+      "tag": "0000_damp_doctor_octopus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1764780408716,
+      "tag": "0001_legal_golden_guardian",
+      "breakpoints": true
+    }
+  ]
+}
